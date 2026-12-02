@@ -1,0 +1,25 @@
+{
+  "name": "tile-cue-lab",
+  "description": "Tile cue layout",
+  "version": "3.0.0",
+  "type": "module",
+  "exports": "./index.js",
+  "license": "BSD-3-Clause",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "dependencies": {
+    "@mapbox/point-geometry": "~1.1.0",
+    "@types/geojson": "^7946.0.16",
+    "pbf": "^5.0.0"
+  },
+  "devDependencies": {
+    "benchmark": "^2.1.4",
+    "eslint-config-mourner": "^4.1.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "index.d.ts"
+  ]
+}
